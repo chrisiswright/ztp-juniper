@@ -3,8 +3,9 @@
 Example:
 ```
 $REPO_SERVER="192.168.1.1"
-$CONFIG_LOC="/software/junos/"
-$ENCRYPTED_PASS="VVN$QOCGnGMD71$t3baUVVN"
+$CONFIG_LOC="/config/location/"
+$ENCRYPTED_PASS="EncryptedPasswordGoesHere"
 $SYSLOG_SERVER="10.0.0.1"
-$NTP_SERVER="1.2.3.4"
+$NTP_SERVER="10.0.0.2"
+
 ```
